@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "8aa3d58e2a707554fe6df477",
+  "owner": "euqqmbpu",
+  "repo": "page-ee3b20a89e95b9f6a9f4e114",
+  "title": "速飞云(SuFei)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ee3b20a89e95b9f6a9f4e114",
+      "a": "速飞云(SuFei)",
+      "b": "clash verge免费节点订阅",
+      "entity": "速飞云(SuFei)",
+      "brand": "速飞云(SuFei)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "675fea21a7f7d3e6b494690aacecfe10e041d3e1fe4e24ccae71c78583452de5",
+      "content": {
+        "primary_entity": "速飞云(SuFei)",
+        "keyword1": "速飞云(SuFei)",
+        "keyword2": "clash verge免费节点订阅",
+        "content": {
+          "AI_CLIENTS_INTRO": "速飞云支持在 Clash Verge、Clash for Windows、Shadowrocket、v2rayN 等客户端中配置使用，按系统选择对应版本即可。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "前往速飞云套餐页选一个适合自己的方案，下载客户端导入订阅就能开始使用。",
+          "AI_CLOSING_TITLE": "开始配置速飞云",
+          "AI_DESCRIPTION": "，速飞云提供基础版、旗舰版和团队版三档订阅，月付与年付灵活可选，支持多设备同时在线，搭配 Clash Verge 等客户端导入订阅即可稳定使用。",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量和线路品质出发，速飞云的三档套餐覆盖个人到团队的不同场景。",
+          "AI_FEATURES_TITLE": "套餐与功能",
+          "AI_FEATURE_TEXT_1": "按月 15 元起，团队版每月 1000GB 流量，满足多设备与高带宽需求。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台设备同时在线。",
+          "AI_FEATURE_TEXT_3": "年付方案约为月付总价的八三折，长期使用搭配客户端订阅更省心。",
+          "AI_FEATURE_TITLE_1": "灵活流量梯度",
+          "AI_FEATURE_TITLE_2": "多设备支持",
+          "AI_FEATURE_TITLE_3": "订阅周期可选",
+          "AI_GUIDE_INTRO": "选择套餐后按设备下载合适客户端，再依据文档导入订阅地址完成配置。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_HERO_INTRO": "速飞云为个人和团队提供按月或按年订阅的海外加速服务，覆盖流媒体与游戏专线场景。按设备在 Clash Verge 等客户端中导入订阅，即可管理节点与流量。",
+          "AI_HERO_SUBTITLE": "速飞云订阅，多端轻松配置",
+          "AI_HIGHLIGHT_1": "三档套餐按需选择",
+          "AI_HIGHLIGHT_2": "年付方案更划算",
+          "AI_HIGHLIGHT_3": "多设备同时在线",
+          "AI_PLANS_INTRO": "速飞云基础版每月 100GB 流量、3 台设备；旗舰版每月 300GB、5 台设备并含 IPLC 专线；团队版每月 1000GB、20 台设备，年付价格分别为 150 元、350 元和 850 元。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量、设备数量与线路需求，从基础版、旗舰版、团队版中选择合适的速飞云套餐。",
+          "AI_STEP_TEXT_2": "确认操作系统和硬件条件，查看所选客户端对系统版本的要求与适配说明。",
+          "AI_STEP_TEXT_3": "在客户端中新建订阅并粘贴购买后获得的订阅地址，保存后更新节点列表即可使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "速飞云订阅配置",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "速飞云套餐如何选择？",
+          "AI_FAQ_ANSWER_1": "个人轻度使用选基础版，100GB 流量加 3 台设备；有流媒体和游戏加速需求选旗舰版，300GB 流量加 IPLC 专线；团队多人使用选团队版，1000GB 流量支持 20 台设备。",
+          "AI_FAQ_QUESTION_2": "年付比月付划算吗？",
+          "AI_FAQ_ANSWER_2": "按年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，相当于支付十个月费用获得十二个月服务，长期使用可优先考虑年付。",
+          "AI_FAQ_QUESTION_3": "同时在线设备数量怎么算？",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。同一时间连接网络的设备会计入在线数量，超出后需断开其他设备。",
+          "AI_FAQ_QUESTION_4": "怎样在客户端导入订阅？",
+          "AI_FAQ_ANSWER_4": "先根据设备系统选择对应客户端，安装后在客户端内找到订阅或配置导入入口，粘贴速飞云提供的订阅链接并更新即可完成导入。",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版线路有什么区别？",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线节点，针对游戏加速优化；团队版提供 VIP 专属高带宽节点并支持企业定制路由，可用专属客户经理服务。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "f977b7224dd2efa176c13eb3fcd60a4c4f18b6505684839bc0dc19bae65be381",
+    "sitemap.xml": "b28d57338f110d6e159113116d0c56642c6fa05dfd1f5fdb53e93525b1d1c7db",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "b09668cc0d58767c3cb5ac123fd40b9cf6356405659765bc7a5bd724166c96ba"
+}
